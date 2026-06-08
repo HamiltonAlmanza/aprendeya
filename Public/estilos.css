@@ -1,0 +1,142 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    margin: 0;
+}
+
+/* CONTENEDOR CENTRADO */
+.container {
+    width: 350px;
+    margin: 100px auto;
+    background: #ffffff;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    text-align: center;
+}
+
+/* TITULOS */
+h2 {
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* INPUTS */
+input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 8px;
+    background: #f1f1f1;
+    transition: 0.3s;
+}
+
+input:focus {
+    background: #e0e0ff;
+    outline: none;
+}
+
+/* BOTONES */
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 15px;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+    background: linear-gradient(135deg, #5a6fd8, #6a3db5);
+}
+
+/* LINKS */
+.link {
+    display: block;
+    margin-top: 15px;
+    color: #667eea;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+/* TABLA CONTENEDOR */
+.table-container {
+    width: 85%;
+    margin: 50px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+/* FORM ARRIBA */
+.form-top {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+.form-top input {
+    width: 200px;
+}
+
+/* BOTON GUARDAR CENTRADO */
+.form-top button {
+    width: 150px;
+}
+
+/* TABLA */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background: #667eea;
+    color: white;
+    padding: 12px;
+}
+
+td {
+    padding: 10px;
+    text-align: center;
+}
+
+tr:nth-child(even) {
+    background: #f5f5f5;
+}
+
+/* BOTONES ACCIONES */
+.btn-edit {
+    background: orange;
+    border-radius: 6px;
+    padding: 6px 10px;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-delete {
+    background: red;
+    border-radius: 6px;
+    padding: 6px 10px;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-edit:hover {
+    transform: scale(1.1);
+}
+
+.btn-delete:hover {
+    transform: scale(1.1);
+}
